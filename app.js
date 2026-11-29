@@ -222,6 +222,24 @@
     $('wl-email').value = '';
   });
   $('restart-btn').addEventListener('click', function () { show('landing'); });
+  var shareCardBtn = $('share-card-btn');
+  if (shareCardBtn) shareCardBtn.addEventListener('click', function () {
+    if (!lastResult || typeof window.downloadIdealShareCard !== 'function') return;
+    var traits = (lastResult.summary || []).map(function (d) {
+      return {
+        label: TV(d.value),
+        dimension: T('dim_' + d.dimension) || d.dimension,
+        liftPct: Math.round((d.diff || 0) * 100)
+      };
+    });
+    window.downloadIdealShareCard({
+      title: T('shareCardTitle'),
+      meta: $('result-meta').textContent,
+      traits: traits,
+      emptyText: T('summaryEmpty')
+    });
+    logEvent('share_card_download', { faceId: lastResult.faceId, lang: window.i18nLang ? window.i18nLang() : 'en' });
+  });
   $('export-btn').addEventListener('click', function () {
     var blob = new Blob([JSON.stringify(loadEvents(), null, 2)], { type: 'application/json' });
     var a = document.createElement('a');

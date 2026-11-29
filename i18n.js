@@ -12,7 +12,7 @@
     en: {
       badgeAi: 'AI-generated content',
       pageTitle: 'Ideal Type Finder — Find your type in 30 picks',
-      toggleLabel: '中文',
+      toggleLabel: '繁中',
       h1: 'Find {label} — by choosing, not describing.',
       audienceLabel: 'your ideal woman',
       lede: "Most people can't describe their type. But you know it when you see it. We show you two faces at a time. You pick the one you like more. That's it.",
@@ -58,6 +58,8 @@
       wlBad: 'Please enter a valid email address.',
       restartBtn: 'Start over',
       exportBtn: 'Export event log (JSON)',
+      shareCardBtn: 'Save share card',
+      shareCardTitle: 'My Ideal Type Profile',
       footerBuild: 'Ideal Type Finder — a small AI preference test.',
       pvTitle: 'Privacy Policy — Ideal Type Finder',
       pvH1: 'Privacy Policy',
@@ -87,7 +89,7 @@
     'zh-Hant': {
       badgeAi: 'AI 生成內容',
       pageTitle: '理想型測驗 — 30 次二選一找到你的理想型',
-      toggleLabel: 'EN',
+      toggleLabel: '日本語',
       h1: '找到{label}——不用描述，用選的。',
       audienceLabel: '你的理想型女生',
       lede: '多數人說不出自己的理想型，但看到就知道。我們一次給你看兩張臉，你選比較喜歡的那一張，就這麼簡單。',
@@ -133,6 +135,8 @@
       wlBad: '請輸入有效的信箱。',
       restartBtn: '重新開始',
       exportBtn: '匯出事件紀錄 (JSON)',
+      shareCardBtn: '下載結果圖卡',
+      shareCardTitle: '我的理想型偏好圖卡',
       footerBuild: 'Ideal Type Finder —— 一個小小的 AI 偏好測驗。',
       pvTitle: '隱私政策 — Ideal Type Finder',
       pvH1: '隱私政策',
@@ -170,14 +174,104 @@
         'long narrow phoenix': '細長丹鳳眼', 'slightly downturned, gentle': '下垂無辜眼',
         'deep': '深膚色', 'fair': '淺膚色', 'light-medium': '中淺膚色', 'medium tan': '小麥膚色'
       }
+    },
+    'ja': {
+      badgeAi: 'AI 生成コンテンツ',
+      pageTitle: '理想タイプ診断 — 30回の二択で見つけるあなたの理想',
+      toggleLabel: 'EN',
+      h1: '{label}を見つけよう——説明ではなく、選ぶだけで。',
+      audienceLabel: 'あなたの理想の女性',
+      lede: '理想のタイプを言葉にするのは難しいもの。でも見れば直感でわかります。2枚の顔を見比べて好きな方を選ぶだけ。それだけです。',
+      step1: '<strong>左右から直感で選択。</strong>最大30ラウンドの二択クイズ。15問以降はいつでも結果をチェックできます。',
+      step2: '<strong>好みを自動学習。</strong>1回の選択ごとにあなたの好みモデルを更新——面倒なフォームやスライダーは不要です。',
+      step3: '<strong>理想のタイプと出会う。</strong>選択から導き出された透かし入り無料プレビューを生成します。',
+      step4: '<strong>高画質版が欲しいですか？</strong>買い切り <strong>$6.99</strong> で高解像度版＋バリエーション3枚をアンロック。',
+      audienceNote: 'このテストは理想の女性像を探したい方向けです。表示される顔はすべて AI が生成した成人（18歳以上）です。',
+      startBtn: '診断をはじめる →',
+      microFree: 'プレイ無料 · 登録不要 · 写真アップロードなし',
+      aiDisclosure: 'すべての顔画像とプレビューは AI 生成です。実在の人物は含まれず、あなたの写真も一切使用しません。',
+      disclosureEvents: 'テスト改善のため匿名の利用イベント（閲覧・完了・チェックアウト押下）を収集します。詳細はプライバシーポリシーをご覧ください。',
+      roundLabel: 'ラウンド {r} / {n}',
+      tasteStability: '好みの安定度：',
+      quizPrompt: 'どちらの顔が{label}に近いですか？',
+      audiencePrompt: '直感で選んでください——正解・不正解はありません。',
+      vsText: 'または',
+      skipBtn: 'どちらもスキップ',
+      earlyBtn: '今すぐ結果を見る →',
+      quizMicro: '好きな顔をタップしてください。テンポよく選んでも正しく集計されます。',
+      resultH2: 'あなたの選択から導かれた理想タイプ',
+      keptChoosing: 'あなたがよく選んだ特徴',
+      summaryEmpty: '特徴を絞り込むには選択数が少ないため、幅広い好みとして集計されました。',
+      summaryLine: '全体平均より +{p}% 多く選択',
+      resultMeta: '{n} 回の選択 · 信頼度：{c} · 終了理由：{r}',
+      conf_High: '高', conf_Medium: '中',
+      finish_converged: '好みが収束しました', finish_max_rounds: '全ラウンド完了', finish_manual_early: '途中で結果を表示',
+      yourPreview: 'プレビュー画像',
+      watermark: 'PREVIEW · AI 生成',
+      paywallH3: '完全版をアンロック — ${price}',
+      payLi1: '透かしなしの高解像度バージョン',
+      payLi2: '理想タイプのバリエーション3枚付き',
+      payLi3: 'サブスクなしの買い切り決済。',
+      payBtn: '${price} でアンロック →',
+      payNoteLive: 'Stripe による安全な決済です。お支払い後、登録メールアドレス宛に高画質版＋バリエーション3枚をお送りします。',
+      payNoteProto: 'プロトタイプ版：決済リンク未設定のためチェックアウトは無効です。',
+      variantsH3: 'バリエーション3枚はこれらの近似候補をもとに生成されます',
+      variantsNote: '本番フローでは、お支払い確認後に高画質版＋3枚のバリエーションを生成してメールでお届けします。',
+      wlH3: '彼女をあなた専用のカスタムモデルにしますか？',
+      wlText: '1対1のカスタムキャラクター制作は現在準備中です。ウェイトリストに登録すると受付開始時にメールでお知らせします。',
+      wlPlaceholder: 'your@email.com', wlBtn: '登録する',
+      wlDone: '登録が完了しました。受付開始時にお知らせします。',
+      wlBad: '有効なメールアドレスを入力してください。',
+      restartBtn: '最初からやり直す',
+      exportBtn: 'イベントログを書き出す (JSON)',
+      shareCardBtn: '結果カードを保存',
+      shareCardTitle: '私の理想タイプ診断カード',
+      footerBuild: 'Ideal Type Finder —— 小さな AI 好み診断テスト。',
+      pvTitle: 'プライバシーポリシー — Ideal Type Finder',
+      pvH1: 'プライバシーポリシー',
+      pvUpdated: '最終更新：2026年10月30日',
+      pvH_test: 'このテストについて',
+      pvP_test: 'Ideal Type Finder は AI 生成された2枚の顔写真から好みを選ぶテストです。選択はブラウザ内で処理され、好みのスタイルを推定します。',
+      pvH_collect: '収集する情報',
+      pvLi1: '<strong>匿名利用イベント。</strong>改善のため匿名の操作イベント（閲覧・完了・決済押下）とランダムなセッションIDを収集します。氏名やメール等の個人情報は含まれません（下記のウェイトリスト登録を除く）。',
+      pvLi2: '<strong>アカウント不要・画像アップロードなし。</strong>会員登録や写真アップロード機能はありません。実在人物の写真も一切使用しません。',
+      pvLi3: '<strong>お支払い。</strong>完全版購入時の決済は Stripe のページ上で処理され、当方がカード番号を閲覧・保存することはありません。<a href="https://stripe.com/privacy">Stripe プライバシーポリシー</a>をご確認ください。',
+      pvLi4: '<strong>ホスティングログ。</strong>本サイトは GitHub Pages で配信されており、標準的なアクセスログが記録される場合があります。',
+      pvH_ai: 'AI 生成コンテンツ',
+      pvP_ai: '表示・納品されるすべての顔画像は AI によって生成されたものであり、実在の人物ではありません。',
+      pvH_waitlist: 'ウェイトリストのメール',
+      pvP_waitlist: 'カスタムモデル待機リストに入力されたメールアドレスは受付開始通知のみに使用し、第三者への販売・共有は行いません。',
+      pvH_contact: 'お問い合わせ',
+      pvP_contact: '本ポリシーまたはご購入に関するご質問は、Stripe の領収書メールへの返信にてお問い合わせください。',
+      pvBack: 'テストに戻る',
+      footerPrivacyLink: 'プライバシーポリシー',
+      footerHomeLink: '← PlAIground Lab トップへ',
+      themeToDark: '☾ ダーク', themeToLight: '☀ ライト',
+      poolError: '顔画像プールを読み込めませんでした。接続を確認して再読み込みしてください。',
+      dim_ethnicity: 'ルーツ', dim_age_segment: '年齢層', dim_face_shape: '輪郭', dim_temperament: '雰囲気',
+      dim_hair_color: '髪色', dim_hair_style: '髪型', dim_eye_shape: '目元', dim_skin_tone: '肌トーン',
+      attr: {
+        'African': 'アフリカ系', 'East Asian': '東アジア系', 'European': 'ヨーロッパ系', 'Latina': 'ラテン系',
+        'Middle Eastern / North African': '中東・北アフリカ系', 'South Asian': '南アジア系', 'Southeast Asian': '東南アジア系',
+        'diamond with prominent cheekbones': 'ひし形（頬骨くっきり）', 'heart-shaped': 'ハート型', 'long': '面長',
+        'oval': '卵型', 'round': '丸顔', 'square with a defined jawline': 'ベース型（輪郭シャープ）',
+        'bold, distinctive': 'クール・個性的', 'calm, intellectual': '知的・落ち着いた雰囲気', 'cool, elegant, high-fashion': 'エレガント・モード系',
+        'innocent, girl-next-door': 'ピュア・親しみやすい', 'mature, confident': '大人・凛とした雰囲気', 'sweet, approachable': '甘い・優しい雰囲気',
+        'black': '黒髪', 'blonde': 'ブロンド', 'dark brown': 'ダークブラウン', 'medium-to-light brown': 'ライトブラウン', 'reddish copper': 'カッパーレッド',
+        'long straight center-parted, falling behind her shoulders': 'センターパートロング', 'low bun': 'ローシニヨン', 'low ponytail': 'ローポニーテール',
+        'almond-shaped': 'アーモンドアイ', 'deep-set': '彫りの深い目元', 'large round with visible double eyelids': 'ぱっちり二重',
+        'long narrow phoenix': '切れ長の目元', 'slightly downturned, gentle': '垂れ目・優しい印象',
+        'deep': 'ディープトーン', 'fair': '色白', 'light-medium': 'ナチュラルライト', 'medium tan': 'ヘルシー小麦肌'
+      }
     }
   };
 
   var LS_KEY = 'idealtype_lang';
   var lang = 'en';
   try {
+    var browserLang = (navigator.language || 'en').toLowerCase();
     lang = localStorage.getItem(LS_KEY) ||
-      ((navigator.language || 'en').toLowerCase().indexOf('zh') === 0 ? 'zh-Hant' : 'en');
+      (browserLang.indexOf('zh') === 0 ? 'zh-Hant' : (browserLang.indexOf('ja') === 0 ? 'ja' : 'en'));
   } catch (e) { /* keep default */ }
   if (!DICT[lang]) lang = 'en';
 
@@ -191,7 +285,7 @@
   function tv(value) { return (dict().attr && dict().attr[value]) || value; }
 
   function applyI18n() {
-    document.documentElement.lang = lang === 'zh-Hant' ? 'zh-Hant' : 'en';
+    document.documentElement.lang = lang;
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       el.textContent = t(el.getAttribute('data-i18n'), { label: t('audienceLabel'), price: window.M0_CONFIG ? window.M0_CONFIG.priceUSD.toFixed(2) : '6.99' });
     });
@@ -219,7 +313,11 @@
   document.addEventListener('DOMContentLoaded', function () {
     var toggle = document.getElementById('lang-toggle');
     if (toggle) {
-      toggle.addEventListener('click', function () { setLang(lang === 'en' ? 'zh-Hant' : 'en'); });
+      var order = ['en', 'zh-Hant', 'ja'];
+      toggle.addEventListener('click', function () {
+        var next = order[(order.indexOf(lang) + 1) % order.length];
+        setLang(next);
+      });
     }
     applyI18n();
   });
